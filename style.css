@@ -1,0 +1,257 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #122f2a;
+  background: #f6f7f1;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header {
+  background: #173d34;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px max(5vw, calc((100vw - 1060px) / 2));
+  gap: 16px;
+}
+header > span {
+  font-size: 0.85rem;
+  color: #d2e6db;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.2rem;
+}
+.mark {
+  border: 1px solid #d5efaf;
+  padding: 0 6px;
+  color: #d5efaf;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 50px 30px;
+}
+.intro,
+.sheethead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.intro > div {
+  max-width: 610px;
+}
+.eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #426750;
+  margin: 0;
+}
+.intro h1 {
+  font:
+    550 clamp(2.4rem, 5vw, 4.5rem)/1.06 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+  margin: 10px 0;
+}
+.intro p:not(.eyebrow),
+#boundary,
+footer {
+  color: #40554e;
+  line-height: 1.5;
+}
+aside {
+  border-left: 2px solid #a7bb87;
+  padding-left: 16px;
+  display: grid;
+  gap: 4px;
+}
+aside b {
+  font-size: 0.73rem;
+}
+aside time {
+  font-weight: 650;
+}
+form {
+  display: grid;
+  grid-template-columns: minmax(200px, 2.5fr) minmax(140px, 1.2fr) minmax(
+      90px,
+      0.9fr
+    ) auto;
+  align-items: end;
+  gap: 14px;
+  margin: 24px 0;
+  background: #e8eee1;
+  border: 1px solid #bfcdb4;
+  padding: 20px;
+  border-radius: 10px;
+}
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+select,
+input,
+button,
+#csv {
+  border: 1px solid #98ac9c;
+  border-radius: 4px;
+  background: white;
+  color: #122f2a;
+  font: inherit;
+  min-width: 0;
+  padding: 11px;
+}
+button,
+#csv {
+  background: #245338;
+  color: white;
+  border-color: #245338;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+#csv {
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+#status {
+  min-height: 1.4em;
+  font-size: 0.9rem;
+}
+#out {
+  border: 1px solid #cdd7c8;
+  border-radius: 10px;
+  background: #fff;
+  padding: 24px;
+}
+.sheethead h2 {
+  font:
+    600 1.8rem/1.16 Georgia,
+    serif;
+  margin: 6px 0;
+}
+.metrics {
+  margin: 22px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid #d6ded1;
+}
+.metrics div {
+  padding: 14px 9px;
+  display: grid;
+  gap: 3px;
+}
+.metrics span {
+  font-size: 0.82rem;
+  color: #475d51;
+}
+.metrics strong {
+  font-size: 1.8rem;
+  font-variant-numeric: tabular-nums;
+}
+.lot {
+  display: grid;
+  grid-template-columns: minmax(0, 2.8fr) minmax(115px, 1fr) minmax(80px, 0.7fr);
+  border-bottom: 1px solid #dee5d9;
+  gap: 14px;
+  padding: 12px 5px;
+  align-items: center;
+}
+.lot code {
+  font:
+    500 0.82rem ui-monospace,
+    monospace;
+  overflow-wrap: anywhere;
+}
+.lot span:last-child {
+  text-align: right;
+  font-weight: 650;
+}
+.reason {
+  font-size: 0.8rem;
+  color: #745421;
+}
+.empty {
+  border-left: 3px solid #bf9854;
+  padding: 10px 14px;
+  background: #f8f5eb;
+}
+summary {
+  cursor: pointer;
+  padding: 16px 0;
+  font-weight: 650;
+}
+footer {
+  font-size: 0.8rem;
+  margin: 20px 0;
+}
+h3 {
+  margin-bottom: 0;
+}
+#boundary {
+  margin-top: 4px;
+  font-size: 0.88rem;
+}
+:focus-visible {
+  outline: 3px solid #aa6200;
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  main {
+    padding: 28px 15px;
+  }
+  .intro,
+  .sheethead {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .intro aside {
+    margin: 0 0 8px;
+  }
+  form {
+    grid-template-columns: 1fr 1fr;
+    padding: 14px;
+  }
+  label:first-child {
+    grid-column: 1/-1;
+  }
+  button {
+    grid-column: 1/-1;
+  }
+  .metrics {
+    gap: 4px;
+  }
+  .metrics div {
+    padding: 12px 4px;
+  }
+  .lot {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lot code {
+    grid-column: 1/-1;
+  }
+  .sheethead h2 {
+    font-size: 1.55rem;
+  }
+  #out {
+    padding: 15px;
+  }
+  header {
+    padding: 15px;
+  }
+}

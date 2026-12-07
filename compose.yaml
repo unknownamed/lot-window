@@ -1,0 +1,10 @@
+services:
+  sco:
+    image: containers.intersystems.com/intersystems/supplychainorchestrator-community:2026.1-1.7.3
+    cpus: 2
+    mem_limit: 1800m
+    ports:
+      - "127.0.0.1:${LOT_WINDOW_PORT:-18437}:8040"
+    volumes:
+      - .:/app:ro
+      - ./.fixture:/tmp/lotwindow:ro

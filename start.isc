@@ -1,0 +1,3 @@
+set rp=##class(%SYS.Python).Import("runpy")
+do rp."run_path"("/app/server.py")
+halt
